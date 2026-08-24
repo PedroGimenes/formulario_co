@@ -1,4 +1,5 @@
 import React, { useState, FormEvent, ChangeEvent } from 'react';
+import './App.css';
 
 interface Form {
   title: string;
